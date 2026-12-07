@@ -1,6 +1,6 @@
 # Milestone Web
 
-A typed Next.js client for the [Milestone API](../milestone-invoicing-api): sign in, see
+A typed Next.js client for the [Milestone API](https://github.com/mostafawebdev/milestone-invoicing-api): sign in, see
 where the money stands, write quotes and invoices, move them through their statuses, and
 open the PDF. Written in TypeScript, end to end.
 
